@@ -15,7 +15,7 @@
 
 <br />
 
-<table>
+<table width="100%">
   <tr>
     <td valign="top">
       <h3>✦ About</h3>
@@ -29,7 +29,7 @@
 
 <h3>✦ Tech Stack</h3>
 
-<table>
+<table width="100%">
   <tr>
     <td valign="top" width="33%">
       <b>Backend</b><br /><br />
@@ -118,7 +118,7 @@
 
 <h3>✦ Education</h3>
 
-<table>
+<table width="100%">
   <tr>
     <td valign="top" width="50%">
       <b>MS Computer Science</b><br /><br />
@@ -131,7 +131,7 @@
   </tr>
 </table>
 
-<table>
+<table width="100%">
   <tr>
     <td valign="top">
       <h3>✦ Let's Talk</h3>
