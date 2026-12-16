@@ -1,51 +1,136 @@
-<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,50:0f172a,100:164e63&text=Daud%20Rauf%20Butt&fontColor=ffffff&fontSize=68&fontAlignY=36&desc=DRB%20%C2%B7%20Full%20Stack%20Engineer%20%C2%B7%20Founder%20%40%20Velocix&descSize=20&descAlignY=58&descColor=67e8f9&animation=fadeIn" alt="Daud Rauf Butt (DRB)" width="100%" /> <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3500&pause=1500&color=94A3B8&center=true&vCenter=true&width=520&lines=Backend+Addicted+-+Full+Stack+Capable" alt="Backend Addicted - Full Stack Capable" />
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,50:0f172a,100:164e63&text=Daud%20Rauf%20Butt&fontColor=ffffff&fontSize=68&fontAlignY=36&desc=DRB%20%C2%B7%20Full%20Stack%20Engineer%20%C2%B7%20Founder%20%40%20Velocix&descSize=20&descAlignY=58&descColor=67e8f9&animation=fadeIn" alt="Daud Rauf Butt (DRB)" width="100%" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3500&pause=1500&color=94A3B8&center=true&vCenter=true&width=520&lines=Backend+Addicted+-+Full+Stack+Capable" alt="Backend Addicted - Full Stack Capable" />
+
 📍 Islamabad, Pakistan
 
 <br />
-<a href="https://imdaudbutt.com"><img src="https://img.shields.io/badge/Portfolio-imdaudbutt.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a> <a href="https://velocixltd.com"><img src="https://img.shields.io/badge/Velocix-velocixltd.com-0891b2?style=for-the-badge" alt="Velocix" /></a> <a href="https://linkedin.com/in/imdaudbutt"><img src="https://img.shields.io/badge/LinkedIn-imdaudbutt-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:daudbutt400@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-</div> <br />
-✦ About
-I'm a Full Stack Engineer and the founder of Velocix, based in Islamabad, Pakistan. I've been building production software since 2020, from real estate analytics and insurance platforms to practice management tools, education products and club management systems.
+<a href="https://imdaudbutt.com"><img src="https://img.shields.io/badge/Portfolio-imdaudbutt.com-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://velocixltd.com"><img src="https://img.shields.io/badge/Velocix-velocixltd.com-0891b2?style=for-the-badge" alt="Velocix" /></a>
+<a href="https://linkedin.com/in/imdaudbutt"><img src="https://img.shields.io/badge/LinkedIn-imdaudbutt-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:daudbutt400@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-I love designing backend architecture: APIs, data models and systems that keep a product fast, reliable and ready to scale. I'm just as at home on the frontend, and I build clean, polished interfaces as confidently as I build the systems behind them.
-
-I run Velocix with a great team of engineers, building web and mobile software for businesses. Our US entity is Infravorx LLC.
-
-Away from the keyboard you'll find me exploring the latest tech gadgets or out on a hike. 🌲
+</div>
 
 <br />
-✦ Tech Stack
-<div align="center">
-<sub><b>LANGUAGES & BACKEND</b></sub><br /><br /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" /> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" /> <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" /> <img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" alt="GraphQL" /> <img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" />
 
-<br />
-<sub><b>FRONTEND</b></sub><br /><br /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" /> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js" /> <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" /> <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux" /> <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" /> <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery" /> <img src="https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white" alt="Storybook" /> <img src="https://img.shields.io/badge/Figma-A259FF?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+<table>
+  <tr>
+    <td valign="top">
+      <h3>✦ About</h3>
+      <p>I'm a <b>Full Stack Engineer</b> and the founder of <b><a href="https://velocixltd.com">Velocix</a></b>, based in Islamabad, Pakistan. I've been building production software since 2020, from real estate analytics and insurance platforms to practice management tools, education products and club management systems.</p>
+      <p>I love designing backend architecture: APIs, data models and systems that keep a product fast, reliable and ready to scale. I'm just as at home on the frontend, and I build clean, polished interfaces as confidently as I build the systems behind them.</p>
+      <p>I run <b>Velocix</b> with a great team of engineers, building web and mobile software for businesses. Our US entity is <b>Infravorx LLC</b>.</p>
+      <p>Away from the keyboard you'll find me exploring the latest tech gadgets or out on a hike. 🌲</p>
+    </td>
+  </tr>
+</table>
 
-<br />
-<sub><b>MOBILE</b></sub><br /><br /> <img src="https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Native" /> <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" /> <img src="https://img.shields.io/badge/iOS%20(Swift)-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS (Swift)" /> <img src="https://img.shields.io/badge/Android%20(Kotlin)-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android (Kotlin)" />
+<h3>✦ Tech Stack</h3>
 
-<br />
-<sub><b>DATA</b></sub><br /><br /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" /> <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="Elasticsearch" /> <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka" /> <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ" /> <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white" alt="Sequelize" /> <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase" /> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+<table>
+  <tr>
+    <td valign="top" width="33%">
+      <b>Backend</b><br /><br />
+      <img src="https://img.shields.io/badge/Node.js-E8ECF2?style=flat-square&logo=nodedotjs&logoColor=334155&labelColor=E8ECF2" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Python-E8ECF2?style=flat-square&logo=python&logoColor=334155&labelColor=E8ECF2" alt="Python" />
+      <img src="https://img.shields.io/badge/Go-E8ECF2?style=flat-square&logo=go&logoColor=334155&labelColor=E8ECF2" alt="Go" />
+      <img src="https://img.shields.io/badge/PHP-E8ECF2?style=flat-square&logo=php&logoColor=334155&labelColor=E8ECF2" alt="PHP" />
+      <img src="https://img.shields.io/badge/Laravel-E8ECF2?style=flat-square&logo=laravel&logoColor=334155&labelColor=E8ECF2" alt="Laravel" />
+      <img src="https://img.shields.io/badge/.NET-E8ECF2?style=flat-square&logo=dotnet&logoColor=334155&labelColor=E8ECF2" alt=".NET" />
+      <img src="https://img.shields.io/badge/Express-E8ECF2?style=flat-square&logo=express&logoColor=334155&labelColor=E8ECF2" alt="Express" />
+      <img src="https://img.shields.io/badge/Django-E8ECF2?style=flat-square&logo=django&logoColor=334155&labelColor=E8ECF2" alt="Django" />
+      <img src="https://img.shields.io/badge/FastAPI-E8ECF2?style=flat-square&logo=fastapi&logoColor=334155&labelColor=E8ECF2" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/NestJS-E8ECF2?style=flat-square&logo=nestjs&logoColor=334155&labelColor=E8ECF2" alt="NestJS" />
+      <img src="https://img.shields.io/badge/GraphQL-E8ECF2?style=flat-square&logo=graphql&logoColor=334155&labelColor=E8ECF2" alt="GraphQL" />
+      <img src="https://img.shields.io/badge/Stripe-E8ECF2?style=flat-square&logo=stripe&logoColor=334155&labelColor=E8ECF2" alt="Stripe" />
+      <img src="https://img.shields.io/badge/Postman-E8ECF2?style=flat-square&logo=postman&logoColor=334155&labelColor=E8ECF2" alt="Postman" />
+    </td>
+    <td valign="top" width="33%">
+      <b>Frontend</b><br /><br />
+      <img src="https://img.shields.io/badge/Figma-E8ECF2?style=flat-square&logo=figma&logoColor=334155&labelColor=E8ECF2" alt="Figma" />
+      <img src="https://img.shields.io/badge/Storybook-E8ECF2?style=flat-square&logo=storybook&logoColor=334155&labelColor=E8ECF2" alt="Storybook" />
+      <img src="https://img.shields.io/badge/Tailwind%20CSS-E8ECF2?style=flat-square&logo=tailwindcss&logoColor=334155&labelColor=E8ECF2" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/React-E8ECF2?style=flat-square&logo=react&logoColor=334155&labelColor=E8ECF2" alt="React" />
+      <img src="https://img.shields.io/badge/Next.js-E8ECF2?style=flat-square&logo=nextdotjs&logoColor=334155&labelColor=E8ECF2" alt="Next.js" />
+      <img src="https://img.shields.io/badge/TypeScript-E8ECF2?style=flat-square&logo=typescript&logoColor=334155&labelColor=E8ECF2" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Redux-E8ECF2?style=flat-square&logo=redux&logoColor=334155&labelColor=E8ECF2" alt="Redux" />
+      <img src="https://img.shields.io/badge/Vue.js-E8ECF2?style=flat-square&logo=vuedotjs&logoColor=334155&labelColor=E8ECF2" alt="Vue.js" />
+      <img src="https://img.shields.io/badge/Angular-E8ECF2?style=flat-square&logo=angular&logoColor=334155&labelColor=E8ECF2" alt="Angular" />
+      <img src="https://img.shields.io/badge/Bootstrap-E8ECF2?style=flat-square&logo=bootstrap&logoColor=334155&labelColor=E8ECF2" alt="Bootstrap" />
+      <img src="https://img.shields.io/badge/jQuery-E8ECF2?style=flat-square&logo=jquery&logoColor=334155&labelColor=E8ECF2" alt="jQuery" />
+    </td>
+    <td valign="top" width="33%">
+      <b>Mobile</b><br /><br />
+      <img src="https://img.shields.io/badge/React%20Native-E8ECF2?style=flat-square&logo=react&logoColor=334155&labelColor=E8ECF2" alt="React Native" />
+      <img src="https://img.shields.io/badge/Flutter-E8ECF2?style=flat-square&logo=flutter&logoColor=334155&labelColor=E8ECF2" alt="Flutter" />
+      <img src="https://img.shields.io/badge/iOS%20(Swift)-E8ECF2?style=flat-square&logo=apple&logoColor=334155&labelColor=E8ECF2" alt="iOS (Swift)" />
+      <img src="https://img.shields.io/badge/Android%20(Kotlin)-E8ECF2?style=flat-square&logo=android&logoColor=334155&labelColor=E8ECF2" alt="Android (Kotlin)" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="33%">
+      <b>Data</b><br /><br />
+      <img src="https://img.shields.io/badge/PostgreSQL-E8ECF2?style=flat-square&logo=postgresql&logoColor=334155&labelColor=E8ECF2" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/MySQL-E8ECF2?style=flat-square&logo=mysql&logoColor=334155&labelColor=E8ECF2" alt="MySQL" />
+      <img src="https://img.shields.io/badge/MongoDB-E8ECF2?style=flat-square&logo=mongodb&logoColor=334155&labelColor=E8ECF2" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/Redis-E8ECF2?style=flat-square&logo=redis&logoColor=334155&labelColor=E8ECF2" alt="Redis" />
+      <img src="https://img.shields.io/badge/Elasticsearch-E8ECF2?style=flat-square&logo=elasticsearch&logoColor=334155&labelColor=E8ECF2" alt="Elasticsearch" />
+      <img src="https://img.shields.io/badge/Kafka-E8ECF2?style=flat-square&logo=apachekafka&logoColor=334155&labelColor=E8ECF2" alt="Kafka" />
+      <img src="https://img.shields.io/badge/RabbitMQ-E8ECF2?style=flat-square&logo=rabbitmq&logoColor=334155&labelColor=E8ECF2" alt="RabbitMQ" />
+      <img src="https://img.shields.io/badge/Prisma-E8ECF2?style=flat-square&logo=prisma&logoColor=334155&labelColor=E8ECF2" alt="Prisma" />
+      <img src="https://img.shields.io/badge/Sequelize-E8ECF2?style=flat-square&logo=sequelize&logoColor=334155&labelColor=E8ECF2" alt="Sequelize" />
+      <img src="https://img.shields.io/badge/Supabase-E8ECF2?style=flat-square&logo=supabase&logoColor=334155&labelColor=E8ECF2" alt="Supabase" />
+      <img src="https://img.shields.io/badge/Firebase-E8ECF2?style=flat-square&logo=firebase&logoColor=334155&labelColor=E8ECF2" alt="Firebase" />
+    </td>
+    <td valign="top" width="33%">
+      <b>Cloud &amp; DevOps</b><br /><br />
+      <img src="https://img.shields.io/badge/Git-E8ECF2?style=flat-square&logo=git&logoColor=334155&labelColor=E8ECF2" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub-E8ECF2?style=flat-square&logo=github&logoColor=334155&labelColor=E8ECF2" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GitLab-E8ECF2?style=flat-square&logo=gitlab&logoColor=334155&labelColor=E8ECF2" alt="GitLab" />
+      <img src="https://img.shields.io/badge/Bitbucket-E8ECF2?style=flat-square&logo=bitbucket&logoColor=334155&labelColor=E8ECF2" alt="Bitbucket" />
+      <img src="https://img.shields.io/badge/Docker-E8ECF2?style=flat-square&logo=docker&logoColor=334155&labelColor=E8ECF2" alt="Docker" />
+      <img src="https://img.shields.io/badge/Kubernetes-E8ECF2?style=flat-square&logo=kubernetes&logoColor=334155&labelColor=E8ECF2" alt="Kubernetes" />
+      <img src="https://img.shields.io/badge/Terraform-E8ECF2?style=flat-square&logo=terraform&logoColor=334155&labelColor=E8ECF2" alt="Terraform" />
+      <img src="https://img.shields.io/badge/AWS-E8ECF2?style=flat-square&logo=amazonwebservices&logoColor=334155&labelColor=E8ECF2" alt="AWS" />
+      <img src="https://img.shields.io/badge/Google%20Cloud-E8ECF2?style=flat-square&logo=googlecloud&logoColor=334155&labelColor=E8ECF2" alt="Google Cloud" />
+      <img src="https://img.shields.io/badge/Vercel-E8ECF2?style=flat-square&logo=vercel&logoColor=334155&labelColor=E8ECF2" alt="Vercel" />
+      <img src="https://img.shields.io/badge/GitHub%20Actions-E8ECF2?style=flat-square&logo=githubactions&logoColor=334155&labelColor=E8ECF2" alt="GitHub Actions" />
+      <img src="https://img.shields.io/badge/Nginx-E8ECF2?style=flat-square&logo=nginx&logoColor=334155&labelColor=E8ECF2" alt="Nginx" />
+      <img src="https://img.shields.io/badge/Sentry-E8ECF2?style=flat-square&logo=sentry&logoColor=334155&labelColor=E8ECF2" alt="Sentry" />
+      <img src="https://img.shields.io/badge/Grafana-E8ECF2?style=flat-square&logo=grafana&logoColor=334155&labelColor=E8ECF2" alt="Grafana" />
+      <img src="https://img.shields.io/badge/Prometheus-E8ECF2?style=flat-square&logo=prometheus&logoColor=334155&labelColor=E8ECF2" alt="Prometheus" />
+      <img src="https://img.shields.io/badge/Jest-E8ECF2?style=flat-square&logo=jest&logoColor=334155&labelColor=E8ECF2" alt="Jest" />
+    </td>
+    <td valign="top" width="33%">
+      <b>AI / ML</b><br /><br />
+      <img src="https://img.shields.io/badge/OpenAI%20API-E8ECF2?style=flat-square&logo=openai&logoColor=334155&labelColor=E8ECF2" alt="OpenAI API" />
+      <img src="https://img.shields.io/badge/LangChain-E8ECF2?style=flat-square&logo=langchain&logoColor=334155&labelColor=E8ECF2" alt="LangChain" />
+      <img src="https://img.shields.io/badge/Hugging%20Face-E8ECF2?style=flat-square&logo=huggingface&logoColor=334155&labelColor=E8ECF2" alt="Hugging Face" />
+      <img src="https://img.shields.io/badge/PyTorch-E8ECF2?style=flat-square&logo=pytorch&logoColor=334155&labelColor=E8ECF2" alt="PyTorch" />
+      <img src="https://img.shields.io/badge/TensorFlow-E8ECF2?style=flat-square&logo=tensorflow&logoColor=334155&labelColor=E8ECF2" alt="TensorFlow" />
+      <img src="https://img.shields.io/badge/Python-E8ECF2?style=flat-square&logo=python&logoColor=334155&labelColor=E8ECF2" alt="Python" />
+      <img src="https://img.shields.io/badge/Vector%20search-E8ECF2?style=flat-square&labelColor=E8ECF2" alt="Vector search" />
+    </td>
+  </tr>
+</table>
 
-<br />
-<sub><b>CLOUD & DEVOPS</b></sub><br /><br /> <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" /> <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" /> <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" /> <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" /> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" /> <img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" alt="Sentry" /> <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" /> <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <h3>✦ Education</h3>
+      <p><b>MS Computer Science</b><br />University of Sialkot</p>
+      <p><b>BS Computer Science</b><br />University of Gujrat</p>
+    </td>
+    <td valign="top" width="50%">
+      <h3>✦ Let's Talk</h3>
+      <p>Have a project in mind or a role to discuss?</p>
+      <p><a href="mailto:daudbutt400@gmail.com"><img src="https://img.shields.io/badge/Email-daudbutt400%40gmail.com-0891b2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a></p>
+    </td>
+  </tr>
+</table>
 
-<br />
-<sub><b>TOOLS</b></sub><br /><br /> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /> <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" /> <img src="https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white" alt="Bitbucket" /> <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" /> <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest" /> <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" /> <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" /> <img src="https://img.shields.io/badge/Yarn-2C8EBB?style=for-the-badge&logo=yarn&logoColor=white" alt="Yarn" />
-
-<br />
-<sub><b>AI / ML</b></sub><br /><br /> <img src="https://img.shields.io/badge/OpenAI%20API-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" /> <img src="https://img.shields.io/badge/LangChain-10B981?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-
-</div> <br />
-✦ Education
-Degree	University
-MS Computer Science	University of Sialkot
-BS Computer Science	University of Gujrat
-
-
-<br /> <div align="center">
-Have a project in mind or a role to discuss?
-<a href="mailto:daudbutt400@gmail.com"><img src="https://img.shields.io/badge/Let's%20talk-daudbutt400%40gmail.com-0891b2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:020617,50:0f172a,100:164e63&section=footer" alt="" width="100%" /> </div>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:020617,50:0f172a,100:164e63&section=footer" alt="" width="100%" />
