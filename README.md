@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,50:0f172a,100:164e63&text=Daud%20Rauf&fontColor=ffffff&fontSize=72&fontAlignY=36&desc=Full%20Stack%20Engineer%20%C2%B7%20Founder%20%40%20Velocix&descSize=20&descAlignY=58&descColor=67e8f9&animation=fadeIn" alt="Daud Rauf" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,50:0f172a,100:164e63&text=Daud%20Rauf%20Butt&fontColor=ffffff&fontSize=68&fontAlignY=36&desc=DRB%20%C2%B7%20Full%20Stack%20Engineer%20%C2%B7%20Founder%20%40%20Velocix&descSize=20&descAlignY=58&descColor=67e8f9&animation=fadeIn" alt="Daud Rauf Butt (DRB)" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=1200&color=94A3B8&center=true&vCenter=true&width=620&lines=BACKEND+addicted.;FULL+stack+capable.;Building+software+at+velocity." alt="Tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3500&pause=1500&color=94A3B8&center=true&vCenter=true&width=520&lines=Backend+Addicted+-+Full+Stack+Capable" alt="Backend Addicted - Full Stack Capable" />
 
 📍 Islamabad, Pakistan
 
@@ -28,20 +28,12 @@ I run **[Velocix](https://velocixltd.com)**, where we build software for busines
 ## ✦ Tech Stack
 
 <div align="center">
-
-<sub><b>LANGUAGES & FRAMEWORKS</b></sub><br /><br />
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,typescript,javascript,php,laravel,react,redux,html,css,tailwind,bootstrap,jquery&perline=14" width="780" alt="Languages and frameworks" />
-
-<br /><br />
-
-<sub><b>DATA</b></sub><br /><br />
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sequelize,prisma,redis,firebase,kafka&perline=8" width="446" alt="Data" />
-
-<br /><br />
-
-<sub><b>INFRASTRUCTURE & TOOLS</b></sub><br /><br />
+<sub><b>LANGUAGES & FRAMEWORKS</b></sub><br />
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,typescript,javascript,php,laravel,react,redux,html,css,tailwind,bootstrap,jquery&perline=14" width="780" alt="Languages and frameworks" /><br />
+<sub><b>DATA</b></sub><br />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sequelize,prisma,redis,firebase,kafka&perline=8" width="446" alt="Data" /><br />
+<sub><b>INFRASTRUCTURE & TOOLS</b></sub><br />
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,git,github,gitlab,bitbucket,jest,postman,figma,vscode,npm,yarn&perline=13" width="725" alt="Tools and infrastructure" />
-
 </div>
 
 <br />
@@ -52,16 +44,6 @@ I run **[Velocix](https://velocixltd.com)**, where we build software for busines
 | :-- | :-- |
 | **MSc Computer Science** | University of Sialkot |
 | **BSc Computer Science** | University of Gujrat |
-
-<br />
-
-## ✦ Certifications
-
-| Certification | Issuer |
-| :-- | :-- |
-| **Microsoft Office Specialist** | Microsoft |
-| **Java Basics** | Oracle Academy |
-| **HTML, CSS, Bootstrap, SQL, Node.js, React, Redux** | Udemy |
 
 <br />
 
