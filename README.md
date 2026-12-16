@@ -19,9 +19,13 @@
 
 ## ✦ About
 
-I build robust, scalable web applications. I'm comfortable across the whole stack, but I'm happiest designing the APIs, data models and systems behind a product.
+I'm a **Full Stack Engineer** and the founder of **[Velocix](https://velocixltd.com)**, based in Islamabad, Pakistan. I've been building production software since 2020, from real estate analytics and insurance platforms to practice management tools, education products and club management systems.
 
-I run **[Velocix](https://velocixltd.com)**, where we build software for businesses, and I'm always learning something new. Away from the keyboard you'll find me exploring the latest tech gadgets or out on a hike. 🌲
+I love designing backend architecture: APIs, data models and systems that keep a product fast, reliable and ready to scale. I'm just as at home on the frontend, and I build clean, polished interfaces as confidently as I build the systems behind them.
+
+I run **Velocix** with a great team of engineers, building web and mobile software for businesses. Our US entity is **Infravorx LLC**.
+
+Away from the keyboard you'll find me exploring the latest tech gadgets or out on a hike. 🌲
 
 <br />
 
