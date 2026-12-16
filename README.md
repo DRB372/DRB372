@@ -23,6 +23,7 @@
       <p>I love designing backend architecture: APIs, data models and systems that keep a product fast, reliable and ready to scale. I'm just as at home on the frontend, and I build clean, polished interfaces as confidently as I build the systems behind them.</p>
       <p>I run <b>Velocix</b> with a great team of engineers, building web and mobile software for businesses. Our US entity is <b>Infravorx LLC</b>.</p>
       <p>Away from the keyboard you'll find me exploring the latest tech gadgets or out on a hike. 🌲</p>
+      <img src="https://capsule-render.vercel.app/api?type=rect&height=1&color=00000000" width="1200" height="1" alt="" />
     </td>
   </tr>
 </table>
@@ -123,10 +124,12 @@
     <td valign="top" width="50%">
       <b>MS Computer Science</b><br /><br />
       University of Sialkot
+      <img src="https://capsule-render.vercel.app/api?type=rect&height=1&color=00000000" width="600" height="1" alt="" />
     </td>
     <td valign="top" width="50%">
       <b>BS Computer Science</b><br /><br />
       University of Gujrat
+      <img src="https://capsule-render.vercel.app/api?type=rect&height=1&color=00000000" width="600" height="1" alt="" />
     </td>
   </tr>
 </table>
@@ -137,6 +140,7 @@
       <h3>✦ Let's Talk</h3>
       <p>Have a project in mind or a role to discuss?</p>
       <p><a href="mailto:daudbutt400@gmail.com"><img src="https://img.shields.io/badge/Email-daudbutt400%40gmail.com-0891b2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a></p>
+      <img src="https://capsule-render.vercel.app/api?type=rect&height=1&color=00000000" width="1200" height="1" alt="" />
     </td>
   </tr>
 </table>
